@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meet &amp; Greet Evening — Networking &amp; Career Guidance | Business Umbrella</title>
+<meta name="description" content="An exclusive evening of networking and career guidance in Dubai. Connect with hiring partners and senior advisors. Three ticket tiers: General Meet &amp; Greet, Private Consultation Upgrade, and VIP Executive Access." />
+<link rel="canonical" href="https://www.businessumbrella.ae/events/meet-and-greet-evening" />
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Meet &amp; Greet Evening — Networking &amp; Career Guidance" />
+<meta property="og:description" content="An exclusive evening of networking and career guidance in Dubai. Three ticket tiers to suit every ambition." />
+<meta property="og:site_name" content="Business Umbrella" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- Structured data: Event -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BusinessEvent",
+  "name": "Meet & Greet Evening — Networking & Career Guidance",
+  "startDate": "2026-08-20T18:00:00+04:00",
+  "endDate": "2026-08-20T21:30:00+04:00",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "location": {
+    "@type": "Place",
+    "name": "Grand Ballroom, Conrad Dubai",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sheikh Zayed Road",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "Business Umbrella",
+    "url": "https://www.businessumbrella.ae"
+  },
+  "offers": [
+    { "@type": "Offer", "name": "General Meet & Greet", "price": "149", "priceCurrency": "AED", "availability": "https://schema.org/InStock" },
+    { "@type": "Offer", "name": "Private Consultation Upgrade", "price": "349", "priceCurrency": "AED", "availability": "https://schema.org/InStock" },
+    { "@type": "Offer", "name": "VIP Executive Access", "price": "699", "priceCurrency": "AED", "availability": "https://schema.org/LimitedAvailability" }
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --navy: #0b1f3a;
+    --navy-2: #12305c;
+    --gold: #c9a24b;
+    --gold-soft: #e7d3a1;
+    --ink: #1a2333;
+    --muted: #5c6a80;
+    --bg: #f6f8fc;
+    --card: #ffffff;
+    --line: #e4e9f2;
+    --radius: 16px;
+    --shadow: 0 10px 40px rgba(11, 31, 58, 0.10);
+    --shadow-sm: 0 4px 18px rgba(11, 31, 58, 0.08);
+    --max: 1160px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.6rem, 3.5vw, 2.3rem); }
+  p { margin: 0 0 1em; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+  .eyebrow {
+    text-transform: uppercase; letter-spacing: .18em; font-size: .78rem;
+    font-weight: 700; color: var(--gold); margin-bottom: .8rem;
+  }
+
+  /* Skip link */
+  .skip { position: absolute; left: -999px; top: 0; background: var(--gold); color: var(--navy); padding: 10px 16px; z-index: 100; }
+  .skip:focus { left: 8px; top: 8px; }
+
+  /* Nav */
+  header.nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(11,31,58,.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+  .brand .dot { width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(135deg, var(--gold), var(--gold-soft)); display: grid; place-items: center; color: var(--navy); font-weight: 900; font-size: .95rem; }
+  .nav-cta { background: var(--gold); color: var(--navy); font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 999px; font-size: .9rem; transition: transform .15s ease, background .15s ease; }
+  .nav-cta:hover { transform: translateY(-1px); background: var(--gold-soft); }
+
+  /* Hero */
+  .hero {
+    position: relative; color: #fff; overflow: hidden;
+    background:
+      radial-gradient(1200px 500px at 80% -10%, rgba(201,162,75,.28), transparent 60%),
+      radial-gradient(900px 500px at 0% 110%, rgba(18,48,92,.9), transparent 55%),
+      linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 22px 22px; opacity: .5; pointer-events: none;
+  }
+  .hero-inner { position: relative; padding: 78px 0 90px; max-width: 760px; }
+  .hero h1 { font-size: clamp(2.1rem, 5.5vw, 3.6rem); font-weight: 800; }
+  .hero .lede { font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: #d7e0f0; max-width: 620px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 14px; margin: 26px 0 30px; }
+  .fact { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); padding: 10px 16px; border-radius: 12px; font-size: .95rem; }
+  .fact b { color: var(--gold-soft); font-weight: 700; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+    font-weight: 700; padding: 14px 26px; border-radius: 999px; font-size: 1rem;
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease; cursor: pointer; border: none;
+  }
+  .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 8px 26px rgba(201,162,75,.35); }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(201,162,75,.45); }
+  .btn-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.35); }
+  .btn-ghost:hover { border-color: #fff; transform: translateY(-2px); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  .section-head { max-width: 660px; margin-bottom: 44px; }
+  .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+  .section-head p { color: var(--muted); font-size: 1.05rem; margin: 0; }
+
+  /* Highlights */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .feature {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; box-shadow: var(--shadow-sm);
+  }
+  .feature .ic { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg, rgba(201,162,75,.18), rgba(201,162,75,.05)); font-size: 1.4rem; margin-bottom: 14px; }
+  .feature h3 { font-size: 1.15rem; }
+  .feature p { color: var(--muted); margin: 0; font-size: .96rem; }
+
+  /* Agenda */
+  .agenda { max-width: 760px; margin: 0 auto; }
+  .agenda-row { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .agenda-row:last-child { border-bottom: none; }
+  .agenda-time { font-weight: 800; color: var(--navy-2); font-variant-numeric: tabular-nums; }
+  .agenda-row h3 { font-size: 1.08rem; margin-bottom: .25em; }
+  .agenda-row p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+  /* Pricing */
+  #tickets { background: linear-gradient(180deg, #fff 0%, #eef2f9 100%); }
+  .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+  .tier {
+    position: relative; background: var(--card); border: 1px solid var(--line);
+    border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column;
+    box-shadow: var(--shadow-sm); transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .tier:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .tier.featured { border: 2px solid var(--gold); box-shadow: 0 16px 50px rgba(201,162,75,.22); }
+  .tier.featured::before {
+    content: "Most Popular"; position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: var(--navy); font-weight: 800; font-size: .72rem;
+    letter-spacing: .1em; text-transform: uppercase; padding: 6px 16px; border-radius: 999px; white-space: nowrap;
+  }
+  .tier-name { font-size: 1.25rem; font-weight: 800; margin-bottom: 4px; }
+  .tier-sub { color: var(--muted); font-size: .92rem; margin-bottom: 20px; min-height: 42px; }
+  .price { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; }
+  .price .cur { font-size: 1rem; font-weight: 700; color: var(--muted); }
+  .price .amt { font-size: 2.6rem; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+  .price .per { color: var(--muted); font-size: .9rem; }
+  .tier-note { font-size: .82rem; color: var(--gold); font-weight: 700; margin-bottom: 22px; }
+  .tier ul { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 12px; }
+  .tier li { position: relative; padding-left: 28px; font-size: .95rem; color: var(--ink); }
+  .tier li::before {
+    content: "✓"; position: absolute; left: 0; top: 0; width: 19px; height: 19px;
+    background: rgba(201,162,75,.15); color: #a9832f; border-radius: 50%;
+    display: grid; place-items: center; font-size: .72rem; font-weight: 900;
+  }
+  .tier li.muted { color: var(--muted); }
+  .tier li.muted::before { content: "–"; background: #eef1f6; color: #b3bcc9; }
+  .tier .btn { width: 100%; justify-content: center; margin-top: auto; }
+  .btn-outline { background: transparent; color: var(--navy-2); border: 1.5px solid var(--navy-2); }
+  .btn-outline:hover { background: var(--navy); color: #fff; transform: translateY(-2px); }
+  .tiers-note { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 28px; }
+
+  /* Speakers */
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+  .speaker { text-align: center; }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%; margin: 0 auto 14px;
+    display: grid; place-items: center; font-size: 1.8rem; font-weight: 800; color: #fff;
+    background: linear-gradient(135deg, var(--navy-2), var(--gold)); box-shadow: var(--shadow-sm);
+  }
+  .speaker h3 { font-size: 1.05rem; margin-bottom: 2px; }
+  .speaker p { margin: 0; color: var(--muted); font-size: .9rem; }
+
+  /* Register */
+  #register { background: var(--navy); color: #fff; }
+  #register .section-head p { color: #c6d2e6; }
+  .reg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+  .reg-list { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 16px; }
+  .reg-list li { display: flex; gap: 12px; align-items: flex-start; color: #dbe4f2; }
+  .reg-list .k { color: var(--gold); font-weight: 800; }
+  form { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); padding: 28px; border-radius: 18px; }
+  .field { margin-bottom: 16px; }
+  label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 6px; color: #dbe4f2; }
+  input, select {
+    width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.2);
+    background: rgba(255,255,255,.06); color: #fff; font-size: 1rem; font-family: inherit;
+  }
+  input::placeholder { color: #9fb0c9; }
+  input:focus, select:focus { outline: 2px solid var(--gold); border-color: transparent; }
+  select option { color: #111; }
+  form .btn { width: 100%; justify-content: center; margin-top: 6px; }
+  .form-note { font-size: .82rem; color: #9fb0c9; margin: 14px 0 0; text-align: center; }
+
+  /* FAQ */
+  .faq { max-width: 780px; margin: 0 auto; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; margin-bottom: 14px; box-shadow: var(--shadow-sm); }
+  summary { cursor: pointer; font-weight: 700; padding: 16px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 1.4rem; color: var(--gold); font-weight: 400; }
+  details[open] summary::after { content: "–"; }
+  details p { color: var(--muted); margin: 0 0 16px; }
+
+  /* Footer */
+  footer { background: #08192f; color: #a9b7cc; padding: 44px 0; text-align: center; font-size: .9rem; }
+  footer .brand { justify-content: center; margin-bottom: 12px; }
+  footer a { color: var(--gold-soft); }
+
+  @media (max-width: 900px) {
+    .grid-3, .tiers { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .reg-grid { grid-template-columns: 1fr; gap: 30px; }
+    .tier.featured { order: -1; }
+  }
+  @media (max-width: 520px) {
+    .agenda-row { grid-template-columns: 1fr; gap: 4px; }
+    .facts { gap: 10px; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><span class="dot">BU</span> Business Umbrella</a>
+    <a class="nav-cta" href="#tickets">Get Tickets</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0;">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Business Umbrella · Invitation</p>
+    <h1>Meet &amp; Greet Evening</h1>
+    <p class="lede">An intimate evening of <strong>networking and career guidance</strong> — connect with hiring partners, senior advisors and ambitious professionals from across the Gulf, over drinks and canapés in the heart of Dubai.</p>
+    <div class="facts">
+      <span class="fact">📅 <b>Thu, 20 August 2026</b></span>
+      <span class="fact">🕕 <b>6:00 PM – 9:30 PM</b></span>
+      <span class="fact">📍 <b>Conrad Dubai, Sheikh Zayed Road</b></span>
+      <span class="fact">🎟️ <b>Limited to 120 guests</b></span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#tickets">View Ticket Tiers →</a>
+      <a class="btn btn-ghost" href="#agenda">See the Evening's Agenda</a>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why attend</p>
+      <h2>An evening designed to move your career forward</h2>
+      <p>Whether you're exploring your next move or looking to grow your network, this is a room worth being in — curated, senior and genuinely useful.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature">
+        <div class="ic">🤝</div>
+        <h3>Meaningful networking</h3>
+        <p>Mingle with hiring managers, recruiters and peers across finance, tech, logistics, real estate and more — no crowded halls, just quality conversations.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">🎯</div>
+        <h3>Expert career guidance</h3>
+        <p>Live panel and group clinic with senior career advisors covering CVs, interviews, salary negotiation and switching industries in the Gulf market.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">🚪</div>
+        <h3>Direct access to opportunity</h3>
+        <p>Meet employers who are actively hiring, and leave with warm introductions rather than another form in an inbox.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section id="agenda" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">The evening</p>
+      <h2>Agenda</h2>
+      <p>A relaxed, well-paced evening — arrive when you like, but the keynote at 6:30 is one to catch.</p>
+    </div>
+    <div class="agenda">
+      <div class="agenda-row"><div class="agenda-time">6:00 PM</div><div><h3>Registration &amp; welcome drinks</h3><p>Check in, collect your badge and settle in with a welcome drink and canapés.</p></div></div>
+      <div class="agenda-row"><div class="agenda-time">6:30 PM</div><div><h3>Opening keynote</h3><p>"Careers that compound" — building a standout professional profile in the Gulf.</p></div></div>
+      <div class="agenda-row"><div class="agenda-time">7:00 PM</div><div><h3>Open networking</h3><p>Structured introductions with hiring partners, advisors and fellow guests.</p></div></div>
+      <div class="agenda-row"><div class="agenda-time">7:45 PM</div><div><h3>Career guidance panel &amp; live clinic</h3><p>Ask-me-anything with senior advisors on CVs, interviews and career moves.</p></div></div>
+      <div class="agenda-row"><div class="agenda-time">8:30 PM</div><div><h3>1-on-1 consultations &amp; VIP roundtable dinner</h3><p>Private sessions for upgraded guests; VIP executive dinner begins in the lounge.</p></div></div>
+      <div class="agenda-row"><div class="agenda-time">9:30 PM</div><div><h3>Close</h3><p>Final introductions and warm farewells.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKETS / PRICING -->
+<section id="tickets">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Choose your experience</p>
+      <h2>Three ways to join the evening</h2>
+      <p>Every ticket includes entry, drinks and canapés, the keynote and the career guidance panel. Upgrade for one-to-one advisory and VIP access.</p>
+    </div>
+    <div class="tiers">
+
+      <!-- Tier 1 -->
+      <div class="tier">
+        <div class="tier-name">General Meet &amp; Greet</div>
+        <div class="tier-sub">Everything you need for a great evening of networking and guidance.</div>
+        <div class="price"><span class="cur">AED</span><span class="amt">149</span><span class="per">/ guest</span></div>
+        <div class="tier-note">Early-bird — first 60 tickets</div>
+        <ul>
+          <li>Entry to the networking evening</li>
+          <li>Welcome drink &amp; canapés</li>
+          <li>Opening keynote</li>
+          <li>Group career-guidance panel &amp; clinic</li>
+          <li>Access to hiring partners</li>
+          <li>Digital career resource pack</li>
+          <li class="muted">1-on-1 private consultation</li>
+          <li class="muted">VIP dinner &amp; lounge access</li>
+        </ul>
+        <a class="btn btn-outline" href="#register" data-tier="General Meet &amp; Greet — AED 149">Register — AED 149</a>
+      </div>
+
+      <!-- Tier 2 (featured) -->
+      <div class="tier featured">
+        <div class="tier-name">Private Consultation Upgrade</div>
+        <div class="tier-sub">The evening, plus dedicated one-to-one time with a senior advisor.</div>
+        <div class="price"><span class="cur">AED</span><span class="amt">349</span><span class="per">/ guest</span></div>
+        <div class="tier-note">Best value for job-seekers</div>
+        <ul>
+          <li><strong>Everything in General</strong>, plus:</li>
+          <li>30-min private 1-on-1 career consultation</li>
+          <li>Personalised CV review &amp; feedback</li>
+          <li>Priority introductions to recruiters</li>
+          <li>Reserved seating for the panel</li>
+          <li>Tailored action plan by email after the event</li>
+          <li class="muted">VIP dinner &amp; lounge access</li>
+        </ul>
+        <a class="btn btn-gold" href="#register" data-tier="Private Consultation Upgrade — AED 349">Register — AED 349</a>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="tier">
+        <div class="tier-name">VIP Executive Access</div>
+        <div class="tier-sub">Our premium track for senior professionals and executives.</div>
+        <div class="price"><span class="cur">AED</span><span class="amt">699</span><span class="per">/ guest</span></div>
+        <div class="tier-note">Strictly limited — 20 seats</div>
+        <ul>
+          <li><strong>Everything in Private Consultation</strong>, plus:</li>
+          <li>Extended 60-min private advisory session</li>
+          <li>Executive roundtable dinner with industry leaders</li>
+          <li>LinkedIn profile optimisation review</li>
+          <li>Complimentary professional headshot</li>
+          <li>VIP lounge access all evening</li>
+          <li>3 months of follow-up mentoring</li>
+        </ul>
+        <a class="btn btn-outline" href="#register" data-tier="VIP Executive Access — AED 699">Register — AED 699</a>
+      </div>
+
+    </div>
+    <p class="tiers-note">Prices are per guest and inclusive of VAT. Group bookings of 4+ receive 10% off — mention it in the notes when you register.</p>
+  </div>
+</section>
+
+<!-- SPEAKERS -->
+<section id="speakers" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Who you'll meet</p>
+      <h2>Advisors &amp; hosts for the evening</h2>
+      <p>Senior advisors from Business Umbrella and guest leaders from across the Gulf's employer community.</p>
+    </div>
+    <div class="grid-4">
+      <div class="speaker"><div class="avatar">BU</div><h3>Business Umbrella</h3><p>Senior Career Advisory Team</p></div>
+      <div class="speaker"><div class="avatar">HR</div><h3>Hiring Partners</h3><p>Employers actively recruiting</p></div>
+      <div class="speaker"><div class="avatar">EX</div><h3>Industry Leaders</h3><p>Executive roundtable guests</p></div>
+      <div class="speaker"><div class="avatar">MC</div><h3>Career Coaches</h3><p>CV, interview &amp; LinkedIn experts</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register">
+  <div class="wrap">
+    <div class="reg-grid">
+      <div>
+        <p class="eyebrow">Reserve your place</p>
+        <h2>Register for the evening</h2>
+        <p style="color:#c6d2e6;">Seats are limited and allocated on a first-come basis. Complete the form and our team will confirm your ticket and share payment details within one business day.</p>
+        <ul class="reg-list">
+          <li><span class="k">When</span>&nbsp; Thursday, 20 August 2026 · 6:00–9:30 PM (GST)</li>
+          <li><span class="k">Where</span>&nbsp; Grand Ballroom, Conrad Dubai, Sheikh Zayed Road, Dubai, UAE</li>
+          <li><span class="k">Dress</span>&nbsp; Smart business / business casual</li>
+          <li><span class="k">Contact</span>&nbsp; <a href="mailto:events@businessumbrella.ae">events@businessumbrella.ae</a> · +971 4 000 0000</li>
+        </ul>
+      </div>
+      <form id="regForm" action="mailto:events@businessumbrella.ae" method="post" enctype="text/plain">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone / WhatsApp</label>
+          <input id="phone" name="phone" type="tel" placeholder="+971 5X XXX XXXX" />
+        </div>
+        <div class="field">
+          <label for="tier">Ticket tier</label>
+          <select id="tier" name="tier">
+            <option>General Meet &amp; Greet — AED 149</option>
+            <option selected>Private Consultation Upgrade — AED 349</option>
+            <option>VIP Executive Access — AED 699</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="guests">Number of guests</label>
+          <input id="guests" name="guests" type="number" min="1" max="10" value="1" />
+        </div>
+        <button class="btn btn-gold" type="submit">Request my ticket →</button>
+        <p class="form-note">No payment is taken now. We'll email you to confirm availability and share secure payment options.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#fff;">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Good to know</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Is this a paid event?</summary><p>Yes. This is a curated, paid networking and career-guidance evening with three ticket tiers, starting at AED 149. Your ticket covers entry, drinks and canapés, the keynote and the group career clinic.</p></details>
+      <details><summary>What's the difference between the tiers?</summary><p>The <strong>General Meet &amp; Greet</strong> covers the full evening and group guidance. The <strong>Private Consultation Upgrade</strong> adds a 30-minute one-to-one session and CV review. <strong>VIP Executive Access</strong> adds an extended advisory session, an executive dinner, LinkedIn review, a headshot and three months of follow-up mentoring.</p></details>
+      <details><summary>Can I upgrade my ticket later?</summary><p>Absolutely — subject to availability. Just reply to your confirmation email and we'll arrange the difference before the event.</p></details>
+      <details><summary>What's the refund policy?</summary><p>Full refunds up to 7 days before the event. Within 7 days, tickets are transferable to another guest but non-refundable. If we ever cancel, you're refunded in full.</p></details>
+      <details><summary>What should I bring?</summary><p>Yourself, business cards if you have them, and — for consultation guests — a copy of your CV (digital is fine). We'll email a short prep note beforehand.</p></details>
+      <details><summary>Is parking available?</summary><p>Yes, complimentary valet and self-parking are available at the venue. Directions are included in your confirmation email.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><span class="dot">BU</span> Business Umbrella</div>
+    <p>Meet &amp; Greet Evening — Networking &amp; Career Guidance · Dubai, UAE</p>
+    <p><a href="https://www.businessumbrella.ae">businessumbrella.ae</a> · <a href="mailto:events@businessumbrella.ae">events@businessumbrella.ae</a></p>
+    <p style="margin-top:14px;opacity:.6;">© 2026 Business Umbrella. A Business Umbrella initiative.</p>
+  </div>
+</footer>
+
+<script>
+  // Pre-select the ticket tier in the form when a "Register" button is clicked.
+  document.querySelectorAll('a[data-tier]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var val = this.getAttribute('data-tier');
+      var select = document.getElementById('tier');
+      if (!select) return;
+      Array.prototype.forEach.call(select.options, function (opt) {
+        if (opt.text.replace(/\s+/g, ' ').trim() === val.replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()) {
+          opt.selected = true;
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
